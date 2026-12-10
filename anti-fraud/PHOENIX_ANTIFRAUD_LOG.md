@@ -30,7 +30,7 @@
 | IMF/INTERPOL "compensation" advance-fee | FTC ReportFraud | **Report #211239755** ✓ |
 | "Mrs. Klatten" $7.5M giveaway | FTC ReportFraud | **Report #211223062** ✓ |
 | Krypton Street SMTK stock pump | SEC Tips | **Submission #17968-891-249-274** ✓ |
-| 44 feed phish + 3 Phoenix-exposed (re-filed) | Google Safe Browsing | Shutdown wave — in progress |
+| Entire OpenPhish feed snapshot (299 URLs) + 3 Phoenix-exposed (re-filed) | Google Safe Browsing | **302 unique URLs filed ✓ — wave complete** |
 
 Google's stated handling time for Cloud abuse requests: typically within a week.
 
