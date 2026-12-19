@@ -1,0 +1,36 @@
+{
+  "pointer": {
+    "fragment_1": {
+      "recovered_fidelity": 0.6625,
+      "shuffled_control": 0.4998,
+      "z_correlation": 1.0
+    },
+    "fragment_2": {
+      "recovered_fidelity": 0.6636,
+      "shuffled_control": 0.4925,
+      "z_correlation": 1.0
+    },
+    "fragment_4": {
+      "recovered_fidelity": 0.6639,
+      "shuffled_control": 0.504,
+      "z_correlation": 1.0
+    }
+  },
+  "scrambling": {
+    "fragment_1": {
+      "recovered_fidelity": 0.7919,
+      "shuffled_control": 0.4988,
+      "z_correlation": 0.6458
+    },
+    "fragment_2": {
+      "recovered_fidelity": 0.9538,
+      "shuffled_control": 0.5055,
+      "z_correlation": 0.9995
+    },
+    "fragment_4": {
+      "recovered_fidelity": 0.9971,
+      "shuffled_control": 0.4915,
+      "z_correlation": 1.0
+    }
+  }
+}

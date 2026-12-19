@@ -1,0 +1,119 @@
+{
+  "results": {
+    "dephasing": {
+      "s0.3_shots100": {
+        "present_estimate": 0.8984,
+        "recovered_past": 0.9744,
+        "wrong_channel_control": 0.9804,
+        "shuffled_control": 0.5058
+      },
+      "s0.3_shots1000": {
+        "present_estimate": 0.8941,
+        "recovered_past": 0.9922,
+        "wrong_channel_control": 0.9933,
+        "shuffled_control": 0.4777
+      },
+      "s0.3_shots10000": {
+        "present_estimate": 0.8993,
+        "recovered_past": 0.998,
+        "wrong_channel_control": 0.9953,
+        "shuffled_control": 0.5213
+      },
+      "s0.6_shots100": {
+        "present_estimate": 0.8058,
+        "recovered_past": 0.9543,
+        "wrong_channel_control": 0.9522,
+        "shuffled_control": 0.4958
+      },
+      "s0.6_shots1000": {
+        "present_estimate": 0.8116,
+        "recovered_past": 0.9867,
+        "wrong_channel_control": 0.969,
+        "shuffled_control": 0.5045
+      },
+      "s0.6_shots10000": {
+        "present_estimate": 0.8031,
+        "recovered_past": 0.996,
+        "wrong_channel_control": 0.9713,
+        "shuffled_control": 0.5057
+      }
+    },
+    "depolarizing": {
+      "s0.3_shots100": {
+        "present_estimate": 0.8496,
+        "recovered_past": 0.9713,
+        "wrong_channel_control": 0.9362,
+        "shuffled_control": 0.4956
+      },
+      "s0.3_shots1000": {
+        "present_estimate": 0.8491,
+        "recovered_past": 0.9916,
+        "wrong_channel_control": 0.948,
+        "shuffled_control": 0.4947
+      },
+      "s0.3_shots10000": {
+        "present_estimate": 0.85,
+        "recovered_past": 0.9976,
+        "wrong_channel_control": 0.9459,
+        "shuffled_control": 0.4971
+      },
+      "s0.6_shots100": {
+        "present_estimate": 0.7032,
+        "recovered_past": 0.9475,
+        "wrong_channel_control": 0.8812,
+        "shuffled_control": 0.485
+      },
+      "s0.6_shots1000": {
+        "present_estimate": 0.701,
+        "recovered_past": 0.985,
+        "wrong_channel_control": 0.9027,
+        "shuffled_control": 0.5138
+      },
+      "s0.6_shots10000": {
+        "present_estimate": 0.7,
+        "recovered_past": 0.9946,
+        "wrong_channel_control": 0.9005,
+        "shuffled_control": 0.4829
+      }
+    },
+    "amplitude_damping": {
+      "s0.3_shots100": {
+        "present_estimate": 0.8962,
+        "recovered_past": 0.9806,
+        "wrong_channel_control": 0.9494,
+        "shuffled_control": 0.5016
+      },
+      "s0.3_shots1000": {
+        "present_estimate": 0.8985,
+        "recovered_past": 0.9935,
+        "wrong_channel_control": 0.9499,
+        "shuffled_control": 0.5027
+      },
+      "s0.3_shots10000": {
+        "present_estimate": 0.8944,
+        "recovered_past": 0.9978,
+        "wrong_channel_control": 0.9457,
+        "shuffled_control": 0.5015
+      },
+      "s0.6_shots100": {
+        "present_estimate": 0.7822,
+        "recovered_past": 0.9662,
+        "wrong_channel_control": 0.8899,
+        "shuffled_control": 0.5026
+      },
+      "s0.6_shots1000": {
+        "present_estimate": 0.7801,
+        "recovered_past": 0.9902,
+        "wrong_channel_control": 0.8977,
+        "shuffled_control": 0.4777
+      },
+      "s0.6_shots10000": {
+        "present_estimate": 0.7832,
+        "recovered_past": 0.9967,
+        "wrong_channel_control": 0.8897,
+        "shuffled_control": 0.511
+      }
+    }
+  },
+  "pass": false
+}

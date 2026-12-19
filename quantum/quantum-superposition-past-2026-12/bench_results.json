@@ -1,0 +1,83 @@
+{
+  "results": {
+    "dephasing": {
+      "0.1": {
+        "present": 0.9673,
+        "recovered": 0.9379,
+        "wrong_channel_control": 0.9206,
+        "shuffled_control": 0.5076
+      },
+      "0.3": {
+        "present": 0.9031,
+        "recovered": 0.8352,
+        "wrong_channel_control": 0.7821,
+        "shuffled_control": 0.5167
+      },
+      "0.5": {
+        "present": 0.8294,
+        "recovered": 0.7441,
+        "wrong_channel_control": 0.6647,
+        "shuffled_control": 0.4896
+      },
+      "0.8": {
+        "present": 0.7338,
+        "recovered": 0.6805,
+        "wrong_channel_control": 0.5468,
+        "shuffled_control": 0.495
+      }
+    },
+    "depolarizing": {
+      "0.1": {
+        "present": 0.95,
+        "recovered": 0.905,
+        "wrong_channel_control": 0.9201,
+        "shuffled_control": 0.5044
+      },
+      "0.3": {
+        "present": 0.85,
+        "recovered": 0.745,
+        "wrong_channel_control": 0.7798,
+        "shuffled_control": 0.5025
+      },
+      "0.5": {
+        "present": 0.75,
+        "recovered": 0.625,
+        "wrong_channel_control": 0.6662,
+        "shuffled_control": 0.5018
+      },
+      "0.8": {
+        "present": 0.6,
+        "recovered": 0.52,
+        "wrong_channel_control": 0.5474,
+        "shuffled_control": 0.5006
+      }
+    },
+    "amplitude_damping": {
+      "0.1": {
+        "present": 0.9674,
+        "recovered": 0.9368,
+        "wrong_channel_control": 0.9369,
+        "shuffled_control": 0.4949
+      },
+      "0.3": {
+        "present": 0.8931,
+        "recovered": 0.8363,
+        "wrong_channel_control": 0.807,
+        "shuffled_control": 0.5009
+      },
+      "0.5": {
+        "present": 0.8186,
+        "recovered": 0.7488,
+        "wrong_channel_control": 0.6996,
+        "shuffled_control": 0.4866
+      },
+      "0.8": {
+        "present": 0.6809,
+        "recovered": 0.6249,
+        "wrong_channel_control": 0.5693,
+        "shuffled_control": 0.5021
+      }
+    }
+  },
+  "pass_rule_strength_0.3": false
+}
