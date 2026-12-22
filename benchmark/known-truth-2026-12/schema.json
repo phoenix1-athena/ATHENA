@@ -1,0 +1,1 @@
+{"case_id":"string","domain":"voynich|kryptos|synthetic","generator":"string","ciphertext":"string","ground_truth":"string","expected_gate":"pass|fail","notes":"string"}

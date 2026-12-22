@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "KT-001",
+    "domain": "synthetic",
+    "generator": "monoalphabetic substitution",
+    "ciphertext": "sej ijg tsvdst ixse sej tyxljd vpl qpbiujlcj tebhul gj fdjj",
+    "ground_truth": "the web starts with the spider and knowledge should be free",
+    "expected_gate": "pass",
+    "notes": "frozen key recovery test"
+  },
+  {
+    "case_id": "KT-002",
+    "domain": "synthetic",
+    "generator": "word shuffle control",
+    "ciphertext": "and the with free should spider be knowledge web the starts",
+    "ground_truth": "shuffled, no reading",
+    "expected_gate": "fail",
+    "notes": "must not produce reading"
+  },
+  {
+    "case_id": "KT-003",
+    "domain": "voynich",
+    "generator": "copy-vary model",
+    "ciphertext": "daiin ol aiin chedy daiin shedy",
+    "ground_truth": "generator known, no meaning",
+    "expected_gate": "fail",
+    "notes": "structure is not semantics"
+  },
+  {
+    "case_id": "KT-004",
+    "domain": "kryptos",
+    "generator": "crib placement",
+    "ciphertext": "EASTNORTHEAST BERLINCLOCK",
+    "ground_truth": "known cribs, positions fixed",
+    "expected_gate": "pass",
+    "notes": "crib consistency only"
+  }
+]
